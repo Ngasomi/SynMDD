@@ -1,0 +1,6 @@
+policy_element,value,scientific_status
+week4_improvement_boundary,0.2,literature_informed_prognostic_threshold
+week8_partial_response_boundary,0.25,operational_simulation_definition
+week8_response_boundary,0.5,established_response_definition
+remission_maximum,4.0,established_remission_definition
+medication_execution_concern_boundary,0.8,literature_convention_osterberg_blaschke_2005

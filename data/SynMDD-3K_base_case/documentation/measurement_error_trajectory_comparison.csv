@@ -1,0 +1,7 @@
+trajectory_group,observed_scores,complete_scores_with_error,latent_course_without_error
+indeterminate,1310,0,0
+delayed_response,511,831,828
+partial_response,505,918,1115
+non_response,490,855,971
+unstable_trajectory,154,329,52
+early_response,30,67,34

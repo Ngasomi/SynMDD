@@ -1,0 +1,7 @@
+trajectory_group,participant_count,cohort_proportion
+indeterminate,1310,0.43666666666666665
+delayed_response,511,0.17033333333333334
+partial_response,505,0.16833333333333333
+non_response,490,0.16333333333333333
+unstable_trajectory,154,0.051333333333333335
+early_response,30,0.01

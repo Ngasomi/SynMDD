@@ -1,0 +1,68 @@
+
+Iteration 0
+  CALIBRATED_MONOTHERAPY_PROPORTIONAL_EFFECT                    0.3500
+  CALIBRATED_COMBINED_TO_MONOTHERAPY_EFFECT_RATIO               1.1000
+  CALIBRATED_TREATMENT_SENSITIVITY_LOG_SD                       0.5000
+  CALIBRATED_TREATMENT_SENSITIVITY_COMPONENT_CORRELATION        0.3000
+  CALIBRATED_DETERIORATION_EPISODE_PROBABILITY                  0.1000
+  CALIBRATED_DETERIORATION_EPISODE_PEAK_POINTS                 10.0000
+  response                     generated 0.2341  target 0.3100  difference -0.0759  outside tolerance
+  remission                    generated 0.0695  target 0.1300  difference -0.0605  outside tolerance
+  response_rr                  generated 1.1672  target 1.2600  difference -0.0928  outside tolerance
+  remission_rr                 generated 0.9847  target 1.2250  difference -0.2403  outside tolerance
+  deterioration                generated 0.0211  target 0.0500  difference -0.0289  outside tolerance
+  deterioration_without_care   generated 0.0822  target 0.1250  difference -0.0428  outside tolerance
+seed_9005:11081: RuntimeWarning: More than 20 figures have been opened. Figures created through the pyplot interface (`matplotlib.pyplot.figure`) are retained until explicitly closed and may consume too much memory. (To control this warning, see the rcParam `figure.max_open_warning`). Consider using `matplotlib.pyplot.close()`.
+seed_9006:11081: RuntimeWarning: More than 20 figures have been opened. Figures created through the pyplot interface (`matplotlib.pyplot.figure`) are retained until explicitly closed and may consume too much memory. (To control this warning, see the rcParam `figure.max_open_warning`). Consider using `matplotlib.pyplot.close()`.
+
+Iteration 1
+  CALIBRATED_MONOTHERAPY_PROPORTIONAL_EFFECT                    0.4117
+  CALIBRATED_COMBINED_TO_MONOTHERAPY_EFFECT_RATIO               1.1071
+  CALIBRATED_TREATMENT_SENSITIVITY_LOG_SD                       0.6027
+  CALIBRATED_TREATMENT_SENSITIVITY_COMPONENT_CORRELATION        0.5247
+  CALIBRATED_DETERIORATION_EPISODE_PROBABILITY                  0.1542
+  CALIBRATED_DETERIORATION_EPISODE_PEAK_POINTS                 11.7151
+  response                     generated 0.3037  target 0.3100  difference -0.0063  outside tolerance
+  remission                    generated 0.1254  target 0.1300  difference -0.0046  outside tolerance
+  response_rr                  generated 1.1760  target 1.2600  difference -0.0840  outside tolerance
+  remission_rr                 generated 1.1668  target 1.2250  difference -0.0582  outside tolerance
+  deterioration                generated 0.0452  target 0.0500  difference -0.0048  outside tolerance
+  deterioration_without_care   generated 0.1283  target 0.1250  difference +0.0033  outside tolerance
+
+Iteration 2
+  CALIBRATED_MONOTHERAPY_PROPORTIONAL_EFFECT                    0.4093
+  CALIBRATED_COMBINED_TO_MONOTHERAPY_EFFECT_RATIO               1.1458
+  CALIBRATED_TREATMENT_SENSITIVITY_LOG_SD                       0.6316
+  CALIBRATED_TREATMENT_SENSITIVITY_COMPONENT_CORRELATION        0.1967
+  CALIBRATED_DETERIORATION_EPISODE_PROBABILITY                  0.1484
+  CALIBRATED_DETERIORATION_EPISODE_PEAK_POINTS                 12.4863
+  response                     generated 0.3107  target 0.3100  difference +0.0007  ok
+  remission                    generated 0.1271  target 0.1300  difference -0.0029  ok
+  response_rr                  generated 1.2798  target 1.2600  difference +0.0198  outside tolerance
+  remission_rr                 generated 1.1934  target 1.2250  difference -0.0316  outside tolerance
+  deterioration                generated 0.0496  target 0.0500  difference -0.0004  ok
+  deterioration_without_care   generated 0.1302  target 0.1250  difference +0.0052  outside tolerance
+
+Iteration 3
+  CALIBRATED_MONOTHERAPY_PROPORTIONAL_EFFECT                    0.4088
+  CALIBRATED_COMBINED_TO_MONOTHERAPY_EFFECT_RATIO               1.1456
+  CALIBRATED_TREATMENT_SENSITIVITY_LOG_SD                       0.6491
+  CALIBRATED_TREATMENT_SENSITIVITY_COMPONENT_CORRELATION        0.3116
+  CALIBRATED_DETERIORATION_EPISODE_PROBABILITY                  0.1391
+  CALIBRATED_DETERIORATION_EPISODE_PEAK_POINTS                 12.8142
+  response                     generated 0.3126  target 0.3100  difference +0.0026  ok
+  remission                    generated 0.1319  target 0.1300  difference +0.0019  ok
+  response_rr                  generated 1.2619  target 1.2600  difference +0.0019  ok
+  remission_rr                 generated 1.2229  target 1.2250  difference -0.0021  ok
+  deterioration                generated 0.0527  target 0.0500  difference +0.0027  ok
+  deterioration_without_care   generated 0.1251  target 0.1250  difference +0.0001  ok
+
+Frozen values:
+  CALIBRATED_MONOTHERAPY_PROPORTIONAL_EFFECT = 0.4088
+  CALIBRATED_COMBINED_TO_MONOTHERAPY_EFFECT_RATIO = 1.1456
+  CALIBRATED_TREATMENT_SENSITIVITY_LOG_SD = 0.6491
+  CALIBRATED_TREATMENT_SENSITIVITY_COMPONENT_CORRELATION = 0.3116
+  CALIBRATED_DETERIORATION_EPISODE_PROBABILITY = 0.1391
+  CALIBRATED_DETERIORATION_EPISODE_PEAK_POINTS = 12.8142
+
+Written calibration_log.json

@@ -1,0 +1,137 @@
+{
+ "base": [],
+ "halflife_low": [
+  [
+   "ACTIVE_PERSISTENCE_SCENARIO = \"base_case\"",
+   "ACTIVE_PERSISTENCE_SCENARIO = \"shorter_persistence\""
+  ]
+ ],
+ "halflife_high": [
+  [
+   "ACTIVE_PERSISTENCE_SCENARIO = \"base_case\"",
+   "ACTIVE_PERSISTENCE_SCENARIO = \"longer_persistence\""
+  ]
+ ],
+ "fluct_sd_low": [
+  [
+   "ACTIVE_DAILY_VARIABILITY_SCENARIO = \"base_case\"",
+   "ACTIVE_DAILY_VARIABILITY_SCENARIO = \"lower_variability\""
+  ]
+ ],
+ "fluct_sd_high": [
+  [
+   "ACTIVE_DAILY_VARIABILITY_SCENARIO = \"base_case\"",
+   "ACTIVE_DAILY_VARIABILITY_SCENARIO = \"higher_variability\""
+  ]
+ ],
+ "volatility_low": [
+  [
+   "ACTIVE_VOLATILITY_SCENARIO = \"base_case\"",
+   "ACTIVE_VOLATILITY_SCENARIO = \"lower_heterogeneity\""
+  ]
+ ],
+ "volatility_high": [
+  [
+   "ACTIVE_VOLATILITY_SCENARIO = \"base_case\"",
+   "ACTIVE_VOLATILITY_SCENARIO = \"higher_heterogeneity\""
+  ]
+ ],
+ "event_impact_low": [
+  [
+   "ACTIVE_LIFE_EVENT_IMPACT_SCENARIO = \"base_case\"",
+   "ACTIVE_LIFE_EVENT_IMPACT_SCENARIO = \"lower_impact\""
+  ]
+ ],
+ "event_impact_high": [
+  [
+   "ACTIVE_LIFE_EVENT_IMPACT_SCENARIO = \"base_case\"",
+   "ACTIVE_LIFE_EVENT_IMPACT_SCENARIO = \"higher_impact\""
+  ]
+ ],
+ "event_duration_low": [
+  [
+   "ACTIVE_LIFE_EVENT_DURATION_SCENARIO = \"base_case\"",
+   "ACTIVE_LIFE_EVENT_DURATION_SCENARIO = \"shorter_duration\""
+  ]
+ ],
+ "event_duration_high": [
+  [
+   "ACTIVE_LIFE_EVENT_DURATION_SCENARIO = \"base_case\"",
+   "ACTIVE_LIFE_EVENT_DURATION_SCENARIO = \"longer_duration\""
+  ]
+ ],
+ "resp_delay_low": [
+  [
+   "ACTIVE_RESPONSE_DELAY_SCENARIO = \"base_case\"",
+   "ACTIVE_RESPONSE_DELAY_SCENARIO = \"lower_timing_heterogeneity\""
+  ]
+ ],
+ "resp_delay_high": [
+  [
+   "ACTIVE_RESPONSE_DELAY_SCENARIO = \"base_case\"",
+   "ACTIVE_RESPONSE_DELAY_SCENARIO = \"higher_timing_heterogeneity\""
+  ]
+ ],
+ "pacing_low": [
+  [
+   "ACTIVE_NOMINAL_TREATMENT_EFFECT_TIME_COURSE = \"base_case\"",
+   "ACTIVE_NOMINAL_TREATMENT_EFFECT_TIME_COURSE = \"slower\""
+  ]
+ ],
+ "pacing_high": [
+  [
+   "ACTIVE_NOMINAL_TREATMENT_EFFECT_TIME_COURSE = \"base_case\"",
+   "ACTIVE_NOMINAL_TREATMENT_EFFECT_TIME_COURSE = \"faster\""
+  ]
+ ],
+ "phq9_error_low": [
+  [
+   "ACTIVE_PHQ9_ERROR_SCENARIO = \"base_case\"",
+   "ACTIVE_PHQ9_ERROR_SCENARIO = \"lower_error\""
+  ]
+ ],
+ "phq9_error_high": [
+  [
+   "ACTIVE_PHQ9_ERROR_SCENARIO = \"base_case\"",
+   "ACTIVE_PHQ9_ERROR_SCENARIO = \"higher_error\""
+  ]
+ ],
+ "ema_offsets_low": [
+  [
+   "EMA_PERSON_SHARED_OFFSET_SD = 1.05",
+   "EMA_PERSON_SHARED_OFFSET_SD = 0.0"
+  ],
+  [
+   "EMA_PERSON_ITEM_OFFSET_SD = 1.05",
+   "EMA_PERSON_ITEM_OFFSET_SD = 0.0"
+  ]
+ ],
+ "ema_offsets_high": [
+  [
+   "EMA_PERSON_SHARED_OFFSET_SD = 1.05",
+   "EMA_PERSON_SHARED_OFFSET_SD = 1.5"
+  ],
+  [
+   "EMA_PERSON_ITEM_OFFSET_SD = 1.05",
+   "EMA_PERSON_ITEM_OFFSET_SD = 1.5"
+  ]
+ ],
+ "missing_informative": [
+  [
+   "OBSERVATION_MISSINGNESS_SCENARIO = \"non_informative_base_case\"",
+   "OBSERVATION_MISSINGNESS_SCENARIO = \"informative_symptom_dependent\""
+  ]
+ ],
+ "calls_null": [
+  [
+   "SCENARIO = \"anchored\"",
+   "SCENARIO = \"null\""
+  ]
+ ],
+ "rmssd_nomed": [
+  [
+   "ACTIVE_MEDICATION_RMSSD_SCENARIO = \"ssri_level_kemp_2014\"",
+   "ACTIVE_MEDICATION_RMSSD_SCENARIO = \"no_medication_effect\""
+  ]
+ ]
+}

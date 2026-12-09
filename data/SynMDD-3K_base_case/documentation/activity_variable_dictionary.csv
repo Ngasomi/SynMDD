@@ -1,0 +1,3 @@
+variable_name,measurement_frequency,device_source,unit,definition,minimum,maximum,validated_biomarker,used_for_response_classification
+daily_step_count,daily,wearable_or_smartphone_activity_sensor,steps_per_day,Total detected steps during the study day.,0,30000,False,False
+sedentary_min,daily,synthetic_wearable_estimated_proxy,waking_minutes_per_day,Synthetic wearable-estimated proxy for waking sedentary time; does not directly measure posture or energy expenditure.,0,1260,False,False

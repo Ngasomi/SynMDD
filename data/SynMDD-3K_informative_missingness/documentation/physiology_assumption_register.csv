@@ -1,0 +1,12 @@
+component,base_case_value,evidence_status,interpretation
+module role,secondary_resting_cardiovascular_monitoring_domain,prespecified_design_decision,Physiology is a secondary monitoring domain.
+measurement context,simulated_daily_quality_controlled_5_min_quiet_resting_summary,standardized_operational_definition,Values represent comparable resting summaries.
+resting heart-rate anchor,mean=70.4; sd=12.2,single_confirmed_mdd_clinical_sample,"A scenario anchor, not an MDD population norm."
+RMSSD anchor,mean=30.9; sd=15.7,single_confirmed_mdd_clinical_sample,"A scenario anchor, not an MDD population norm."
+RMSSD distribution,log_normal,distributional_design_decision,Preserves positivity and right skew.
+symptom effects,mean_zero_participant_specific_slopes,conservative_evidence_informed_assumption,No universal severity direction is imposed.
+between-within variance allocation,RHR=0.75; log_RMSSD=0.7,operational_assumption,Must be evaluated in sensitivity analyses.
+shared autonomic structure,inverse_non_deterministic_RHR_RMSSD_relationship,physiologically_informed_operational_structure,Variables share variation but remain distinct.
+cross-domain direct effects,none,conservative_structural_decision,Avoids unsupported causal pathways.
+response classification,prespecified_longitudinal_phq9_rules_only,prespecified_scientific_safeguard,Physiology cannot determine response class.
+complete-data generation,missingness_applied_later,prespecified_generation_order,Unobserved measurements will remain missing.

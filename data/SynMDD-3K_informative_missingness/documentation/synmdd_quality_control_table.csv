@@ -1,0 +1,23 @@
+check,target_or_reference,observed,status,interpretation
+participant_count,3000,3000,pass,Every generated participant is retained.
+outcome_based_sampling,none,none,pass,"Response frequencies are outputs of the generator, not imposed quotas."
+baseline_phq9_mean,17.50,17.56,pass,Finite-sample baseline calibration.
+baseline_phq9_sd,4.50,4.53,pass,Finite-sample baseline calibration.
+week12_response_proportion,0.31 (Katzelnick 2011; practice range 0.08-0.55),0.309,pass,Calibration target on separate seeds; routine-care anchor whose rates include clinician-driven treatment changes (with-review outcome).
+week12_remission_proportion,0.13 (Katzelnick 2011; practice range 0.00-0.32),0.126,pass,Calibration target on separate seeds; same anchor and outcome layer as the response check.
+mean_phq9_reduction_vs_lewis,external comparison: 4.71 (CI 3.89-5.53),5.89,informational,"Not a calibration target: the Katzelnick rate anchor implies a larger mean reduction than the Lewis change estimate; the disagreement between anchors is documented, and the Lewis-anchored parameter set remains available as the conservative companion."
+week12_phq9_sd,5.90,6.28,pass,"External check, not calibrated: the proportional effect model compresses baseline spread, so a gap below 5.9 is expected and reported."
+study_dropout_proportion,0.100,0.105,pass,"Observation-process calibration, not a universal clinical rate."
+week12_endpoint_availability,reported_not_forced,0.633,pass,Missing endpoints remain visible and are not reclassified.
+reliable_deterioration_proportion,0.050 (Cuijpers 2021; calibration target),0.044,pass,Share ending at least 6 PHQ-9 points worse than baseline. Calibrated on separate seeds to about 5% of treated patients.
+reliable_deterioration_without_care_proportion,0.125 (Cuijpers 2021 control groups 12-13%; calibration target),0.125,pass,Counterfactual endpoint with the care-associated improvement removed.
+medication_adherent_patient_share_before_support,0.58 (Halkjaer-Lassen 2025; 95% CI 0.46-0.70),0.580,pass,Share of medication users taking at least 80% of doses in the calibration simulation without adherence support (Cell 12).
+medication_adherent_patient_share_realised,reported; expected above the pre-support value,0.693,informational,Realised share after review-triggered adherence support (OR 1.62).
+multi_seed_audit,20 seeds; release row reproduced live,20 seeds; reproduced=True,pass,"Quantifies random-seed variation across clinical, observation and behavioural modules; the release row is recomputed and matched."
+standardised_combined_vs_monotherapy_response_rr,1.260 (calibration target),1.291,pass,Calibrated on separate seeds; checked against the Cuijpers et al. (2020) confidence limits.
+response_rr_psychotherapy_vs_medication_standardised,0.99 (0.92-1.08),1.102,review,"Held out from calibration; independent plausibility check. Single-seed relative risks vary by more than the published interval width, so judge a 'review' against the 20-seed audit value, not this seed alone."
+smd_combined_vs_psychotherapy_standardised,0.3 (0.14-0.45),0.183,pass,"Held out from calibration; independent plausibility check. Single-seed relative risks vary by more than the published interval width, so judge a 'review' against the 20-seed audit value, not this seed alone."
+smd_combined_vs_medication_standardised,0.33 (0.2-0.47),0.179,review,"Held out from calibration; independent plausibility check. Single-seed relative risks vary by more than the published interval width, so judge a 'review' against the 20-seed audit value, not this seed alone."
+weekday_home_stay_median,RADAR-MDD descriptive reference: 1254 minutes,1252.0 minutes,pass,Cohort-level weekday calibration anchor; not an individual target.
+weekend_home_stay_median,RADAR-MDD descriptive reference: 1338 minutes,1336.0 minutes,pass,Cohort-level weekend calibration anchor; not an individual target.
+two_week_symptom_home_stay_association,positive direction; not a numeric RADAR-MDD replication target,0.103,pass,"Unadjusted 14-day simulated correlation. RADAR-MDD reported an adjusted PHQ-8 coefficient, so the values are not directly comparable."

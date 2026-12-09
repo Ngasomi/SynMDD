@@ -1,0 +1,9 @@
+component,base_case_value,evidence_status,interpretation
+module role,secondary_longitudinal_monitoring_domain,prespecified_design_decision,Sleep is secondary to PHQ-9 outcomes.
+response classification,prespecified_longitudinal_phq9_rules_only,prespecified_scientific_safeguard,Sleep cannot determine response class.
+selected daily variables,"total_sleep_min, sleep_efficiency, WASO_min, sleep_midpoint_hour",literature_and_expert_informed,"Covers sleep quantity, continuity, fragmentation and timing."
+weekly midpoint variability,circular_standard_deviation_in_minutes,supported_by_longitudinal_MDD_research,"Represents within-person regularity, not a diagnostic threshold."
+sleep quantity symptom direction,participant_specific_no_universal_direction,conservative_structural_assumption,Avoids assuming greater symptoms always mean shorter sleep.
+sleep continuity symptom direction,-0.04,literature_informed_operational_coefficient,"Higher symptoms tend to reduce efficiency, with noise."
+absolute midpoint direction,no_universal_mean_direction,conservative_structural_assumption,Timing is interpreted relative to each participant's pattern.
+complete-data generation,missingness_applied_later,prespecified_generation_order,Separates underlying sleep from whether it was recorded.

@@ -1,0 +1,8 @@
+parameter,lower_scenario,base_case,upper_scenario,reason
+TIME_IN_BED_REFERENCE_MIN,450.0,510.0,570.0,The base-case sleep opportunity is operational.
+SLEEP_EFFICIENCY_REFERENCE,0.75,0.8,0.85,No patient-level calibration dataset is available.
+TIME_IN_BED_SYMPTOM_SLOPE_MEAN_MIN_PER_POINT,0.0,4.0,8.0,Offsets a forced population decline in total sleep while retaining participant-specific directions.
+SLEEP_EFFICIENCY_SYMPTOM_EFFECT_ABSOLUTE_VALUE,0.0,0.04,0.08,The symptom-to-efficiency coefficient is operational.
+SLEEP_MIDPOINT_BASE_DAILY_ERROR_SD_HOUR,0.35,0.55,0.85,Daily sleep-timing variability requires calibration.
+SLEEP_SYMPTOM_LOG_SD_EFFECT_PER_POINT,0.0,0.02,0.04,The symptom-to-irregularity coefficient is operational.
+WASO_SHARE_OF_WAKE_REFERENCE,0.4,0.55,0.7,WASO is constrained coherently but not empirically calibrated.

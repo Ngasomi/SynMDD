@@ -1,0 +1,5 @@
+variable_name,measurement_frequency,device_source,unit,definition,minimum,maximum,validated_biomarker,used_for_response_classification
+incoming_call_count,daily,smartphone_call_log_metadata,connected_calls_per_day,Number of connected incoming calls.,0,100,False,False
+outgoing_call_count,daily,smartphone_call_log_metadata,connected_calls_per_day,Number of connected outgoing calls.,0,100,False,False
+incoming_call_duration_min,daily,smartphone_call_log_metadata,minutes_per_day,Total duration of connected incoming calls.,0,1440,False,False
+outgoing_call_duration_min,daily,smartphone_call_log_metadata,minutes_per_day,Total duration of connected outgoing calls.,0,1440,False,False

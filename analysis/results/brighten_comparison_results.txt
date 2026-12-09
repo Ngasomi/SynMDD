@@ -1,0 +1,111 @@
+
+================ BRIGHTEN ================
+Note: sum_phq9 differs from the item sum in 37.0% of follow-up rows; item sums are used.
+Note: 117 participants have follow-up but no baseline; excluded.
+
+PART 1: PHQ-9 course
+
+--- Brighten pooled: 1919 with baseline, 1487 with baseline >= 10 ---
+Baseline: mean 16.12, SD 4.23, median 16 (IQR 13 to 19); 10-14 39.7%, 15-19 37.5%, 20-27 22.9%
+Week | n | % completed | mean | SD
+   0 | 1487 | 100.0 | 16.12 | 4.23
+   2 | 456 | 30.7 | 11.76 | 5.49
+   4 | 417 | 28.0 | 10.12 | 5.75
+   6 | 329 | 22.1 | 9.33 | 5.97
+   8 | 292 | 19.6 | 9.53 | 6.15
+  10 | 258 | 17.4 | 9.22 | 6.11
+  12 | 231 | 15.5 | 8.73 | 5.98
+Change from -> to | n | mean | SD | mean absolute
+ 0 ->  2 | 456 | -4.16 | 5.33 | 5.32
+ 2 ->  4 | 361 | -1.55 | 4.54 | 3.71
+ 4 ->  6 | 296 | -0.55 | 4.14 | 2.96
+ 6 ->  8 | 257 | 0.06 | 4.02 | 2.76
+ 8 -> 10 | 233 | -0.08 | 3.61 | 2.53
+10 -> 12 | 202 | -0.12 | 3.80 | 2.69
+ 0 -> 12 | 231 | -6.89 | 6.25 | 7.84
+Within-person SD, weeks 2-12 (people with >= 3 scores, n = 338): mean 3.00, median 2.64
+
+--- Brighten-v1: 957 with baseline, 754 with baseline >= 10 ---
+Baseline: mean 15.80, SD 4.17, median 16 (IQR 12 to 19); 10-14 43.0%, 15-19 35.4%, 20-27 21.6%
+Week | n | % completed | mean | SD
+   0 | 754 | 100.0 | 15.80 | 4.17
+   2 | 351 | 46.6 | 10.68 | 5.13
+   4 | 331 | 43.9 | 9.28 | 5.47
+   6 | 276 | 36.6 | 8.67 | 5.62
+   8 | 236 | 31.3 | 8.87 | 5.77
+  10 | 211 | 28.0 | 8.51 | 5.78
+  12 | 192 | 25.5 | 8.32 | 5.68
+Change from -> to | n | mean | SD | mean absolute
+ 0 ->  2 | 351 | -5.09 | 5.19 | 5.84
+ 2 ->  4 | 305 | -1.44 | 4.41 | 3.58
+ 4 ->  6 | 263 | -0.75 | 4.17 | 3.00
+ 6 ->  8 | 226 | 0.20 | 4.09 | 2.81
+ 8 -> 10 | 198 | 0.00 | 3.72 | 2.54
+10 -> 12 | 180 | -0.01 | 3.88 | 2.73
+ 0 -> 12 | 192 | -7.31 | 6.14 | 7.99
+Within-person SD, weeks 2-12 (people with >= 3 scores, n = 276): mean 3.00, median 2.52
+
+--- Brighten-v2: 962 with baseline, 733 with baseline >= 10 ---
+Baseline: mean 16.45, SD 4.28, median 16 (IQR 13 to 19); 10-14 36.3%, 15-19 39.6%, 20-27 24.1%
+Week | n | % completed | mean | SD
+   0 | 733 | 100.0 | 16.45 | 4.28
+   2 | 105 | 14.3 | 15.35 | 5.11
+   4 | 86 | 11.7 | 13.33 | 5.73
+   6 | 53 | 7.2 | 12.75 | 6.56
+   8 | 56 | 7.6 | 12.34 | 6.91
+  10 | 47 | 6.4 | 12.40 | 6.58
+  12 | 39 | 5.3 | 10.74 | 7.03
+Change from -> to | n | mean | SD | mean absolute
+ 0 ->  2 | 105 | -1.06 | 4.61 | 3.59
+ 2 ->  4 | 56 | -2.18 | 5.22 | 4.43
+ 4 ->  6 | 33 | 1.03 | 3.61 | 2.67
+ 6 ->  8 | 31 | -1.00 | 3.30 | 2.42
+ 8 -> 10 | 35 | -0.54 | 2.91 | 2.49
+10 -> 12 | 22 | -1.00 | 3.01 | 2.36
+ 0 -> 12 | 39 | -4.82 | 6.46 | 7.13
+Within-person SD, weeks 2-12 (people with >= 3 scores, n = 62): mean 2.99, median 2.87
+
+PART 2: daily mood (PHQ-2, 0-6)
+Daily PHQ-2 completion: people 711, median days rated 30 of 84, mean 42.1% of days
+14-day mean PHQ-2 vs PHQ-9: people 495, pairs 2838, between-person r 0.744, within-person r 0.513
+
+PART 3: passive sensing vs daily mood
+PHQ-2 vs mobility: people 210, days 9257, pooled within-person r -0.051, median individual r -0.050, individuals with p < 0.05: 11.4%
+PHQ-2 vs mobility_radius: people 211, days 9255, pooled within-person r -0.020, median individual r -0.071, individuals with p < 0.05: 8.1%
+PHQ-2 vs call_count: people 168, days 9989, pooled within-person r -0.002, median individual r -0.015, individuals with p < 0.05: 11.3%
+PHQ-2 vs sms_count: people 164, days 9989, pooled within-person r -0.053, median individual r -0.021, individuals with p < 0.05: 12.8%
+PHQ-2 vs aggregate_communication: people 169, days 9989, pooled within-person r -0.052, median individual r -0.017, individuals with p < 0.05: 15.4%
+
+================ SynMDD-3K ================
+
+PART 1: PHQ-9 course
+
+--- SynMDD-3K: 3000 with baseline, 3000 with baseline >= 10 ---
+Baseline: mean 17.56, SD 4.53, median 17 (IQR 14 to 21); 10-14 29.5%, 15-19 35.6%, 20-27 34.8%
+Week | n | % completed | mean | SD
+   0 | 3000 | 100.0 | 17.56 | 4.53
+   2 | 2176 | 72.5 | 16.73 | 4.76
+   4 | 2078 | 69.3 | 15.12 | 4.67
+   6 | 1974 | 65.8 | 13.78 | 5.05
+   8 | 1977 | 65.9 | 12.87 | 5.53
+  10 | 1882 | 62.7 | 12.18 | 6.00
+  12 | 1804 | 60.1 | 11.68 | 6.29
+Change from -> to | n | mean | SD | mean absolute
+ 0 ->  2 | 2176 | -0.78 | 2.28 | 1.91
+ 2 ->  4 | 1585 | -1.67 | 3.28 | 2.92
+ 4 ->  6 | 1474 | -1.32 | 3.36 | 2.84
+ 6 ->  8 | 1439 | -0.94 | 3.37 | 2.74
+ 8 -> 10 | 1424 | -0.71 | 3.31 | 2.66
+10 -> 12 | 1325 | -0.57 | 3.20 | 2.56
+ 0 -> 12 | 1804 | -5.84 | 6.19 | 7.01
+Within-person SD, weeks 2-12 (people with >= 3 scores, n = 2421): mean 3.26, median 3.00
+
+PART 2: daily mood (EMA depressed mood + loss of interest)
+Daily EMA completion: people 2998, median days rated 59 of 84, mean 66.5% of days
+14-day mean EMA mood vs PHQ-9: people 2710, pairs 11590, between-person r 0.791, within-person r 0.789
+Check, EMA mood on the PHQ-2 scale (0-6): people 2710, pairs 11590, between-person r 0.790, within-person r 0.772
+
+PART 3: passive sensing vs daily mood
+EMA mood vs time_away_from_home_min: people 2883, days 137055, pooled within-person r -0.033, median individual r -0.029, individuals with p < 0.05: 5.6%
+EMA mood vs normalized_location_entropy: people 2883, days 137055, pooled within-person r -0.032, median individual r -0.034, individuals with p < 0.05: 5.3%
+EMA mood vs call_count: people 2038, days 118063, pooled within-person r 0.005, median individual r 0.011, individuals with p < 0.05: 7.8%

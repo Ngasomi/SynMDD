@@ -1,0 +1,7 @@
+component,base_case_value,evidence_status,interpretation
+selected variables,"incoming_call_count, outgoing_call_count, incoming_call_duration_min, outgoing_call_duration_min",literature_and_design_informed,"Call direction, count and duration remain separate."
+person-level baseline distributions,counts=negative_binomial; duration=log_normal,operational_distributional_choice,Stable between-person variation dominates.
+symptom scale,latent_change_from_baseline_per_reference_sd,prespecified_methodological_safeguard,"Prospective: same-day latent state minus own baseline, divided by the prespecified baseline SD; no later assessments and no HDRS-to-PHQ-9 conversion are used."
+symptom-slope scenario,anchored,small_operational_effects_with_sensitivity_scenario,Slopes are not clinical effect estimates.
+call-log platform availability,0.2,operational_platform_mix,iOS participants have no observable call metadata.
+construct limitation,communication_metadata_not_social_quality,prespecified_interpretation_safeguard,"Calls do not measure support, isolation or relationship quality."

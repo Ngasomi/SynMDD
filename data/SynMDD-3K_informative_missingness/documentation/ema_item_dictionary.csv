@@ -1,0 +1,5 @@
+variable_name,prompt,definition,minimum,maximum,direction,measurement_role,validated_scale,used_for_response_classification
+ema_depressed_mood,How depressed do you feel right now?,Momentary depressed mood.,0,10,Higher values indicate greater momentary difficulty.,synthetic_daily_single_item_ema,False,False
+ema_loss_of_interest,How much loss of interest or pleasure do you feel right now?,Momentary loss of interest or pleasure.,0,10,Higher values indicate greater momentary difficulty.,synthetic_daily_single_item_ema,False,False
+ema_low_energy,How much low energy do you feel right now?,Momentary low energy.,0,10,Higher values indicate greater momentary difficulty.,synthetic_daily_single_item_ema,False,False
+ema_perceived_stress,How stressed do you feel right now?,Momentary perceived stress.,0,10,Higher values indicate greater momentary difficulty.,synthetic_daily_single_item_ema,False,False

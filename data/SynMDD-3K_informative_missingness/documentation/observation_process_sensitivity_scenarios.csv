@@ -1,0 +1,12 @@
+parameter,lower_scenario,base_case,upper_scenario,evidence_status,reason
+STUDY_DROPOUT_TARGET_PROPORTION,0.05,0.1,0.2,operational,No directly transportable 12-week study-dropout rate.
+POSTBASELINE_PHQ9_TARGET_AVAILABILITY_ACTIVE,0.55,0.7,0.85,literature_informed_anchor,Schedule and platform differ from RADAR-Engage.
+EMA_TARGET_AVAILABILITY_ACTIVE,0.5,0.7,0.85,literature_informed_operational,Daily EMA burden differs from weekly PHQ-8 burden.
+WEARABLE_TARGET_AVAILABILITY_ACTIVE,0.65,0.8809523809523809,0.95,literature_informed_anchor,Wear time and data-quality definitions vary.
+PHONE_TARGET_AVAILABILITY_ACTIVE,0.7,0.9,0.97,operational,Operating systems and permissions vary by protocol.
+GPS_AVAILABILITY_GIVEN_PHONE,0.7,0.9,0.98,operational,GPS can fail while other phone streams remain available.
+RMSSD_QUALITY_GIVEN_WEARABLE,0.7,0.9,0.98,operational,RMSSD requires adequate valid interbeat intervals.
+LIFE_EVENT_REPORT_PROBABILITY_IF_ASSESSED,0.6,0.8,1.0,operational,Event reporting and recall are imperfectly known.
+MIN_VALID_SLEEP_NIGHTS_PER_WEEK,2.0,3.0,5.0,operational,Reliability depends on the number of observed nights.
+AVAILABILITY_SYMPTOM_LOG_ODDS_PER_POINT,-0.08,-0.08,0.0,informative_missingness_sensitivity,Tests lower availability during greater symptoms.
+DROPOUT_SYMPTOM_LOG_ODDS_PER_POINT,0.0,0.08,0.08,informative_missingness_sensitivity,Tests greater dropout risk during greater symptoms.

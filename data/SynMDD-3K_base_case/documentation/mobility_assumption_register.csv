@@ -1,0 +1,13 @@
+component,base_case_value,evidence_status,interpretation
+module role,secondary_longitudinal_monitoring_domain,prespecified_design_decision,Mobility is secondary to PHQ-9 outcomes.
+response classification,prespecified_longitudinal_phq9_rules_only,prespecified_scientific_safeguard,Mobility cannot determine response class.
+selected variables,"time_at_home_min, time_away_from_home_min, normalized_location_entropy",literature_and_expert_informed,Captures home confinement and geographic diversity.
+domain separation,True,prespecified_construct_definition,Geographic movement is not equivalent to bodily activity.
+weekday home-stay reference,1254.0,literature_informed_scenario_anchor,RADAR-MDD median converted to minutes.
+weekend home-stay reference,1338.0,literature_informed_scenario_anchor,RADAR-MDD median converted to minutes.
+weekday symptom effect,10.0,operational_heterogeneous_association,A small association with a standardised hidden daily symptom state; not a PHQ-9-points-to-minutes or causal rule.
+weekend symptom effect,0.0,conservative_base_case,No direct weekend association is imposed because the RADAR-MDD weekend interval included no association.
+activity connection,modest_truth_only_shared_daily_residual,prespecified_structural_assumption,Connects domains without treating steps as GPS movement.
+location entropy,normalized_Shannon_entropy_0_to_1,standard_feature_definition,Derived from simulated home and non-home time shares; no separate direct symptom-to-entropy coefficient is imposed.
+raw GPS,False,privacy_preserving_design_decision,Only daily summaries are generated.
+complete-data generation,missingness_applied_later,prespecified_generation_order,Separates mobility behavior from whether GPS observed it.

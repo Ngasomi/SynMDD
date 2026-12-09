@@ -1,0 +1,258 @@
+table_name,variable_name,pandas_dtype,missing_count,missing_proportion,description
+participants,participant_id,string,0,0.0,Unique identifier for a synthetic participant.
+participants,enrolment_offset_days,int64,0,0.0,See the domain-generating notebook cell and assumption register.
+participants,participant_index_date,datetime64[us],0,0.0,See the domain-generating notebook cell and assumption register.
+participants,baseline_assessment_date,datetime64[us],0,0.0,See the domain-generating notebook cell and assumption register.
+participants,baseline_phq9_score,int16,0,0.0,"PHQ-9-related field; see Cells 4, 18, 27 and 28."
+participants,baseline_phq9_severity,string,0,0.0,"PHQ-9-related field; see Cells 4, 18, 27 and 28."
+participants,treatment_episode_number,int64,0,0.0,See the domain-generating notebook cell and assumption register.
+participants,treatment_start_week,int64,0,0.0,See the domain-generating notebook cell and assumption register.
+participants,treatment_start_day,int64,0,0.0,See the domain-generating notebook cell and assumption register.
+participants,treatment_start_date,datetime64[us],0,0.0,See the domain-generating notebook cell and assumption register.
+participants,treatment_assignment_stratum,string,0,0.0,See the domain-generating notebook cell and assumption register.
+participants,initial_treatment_type,string,0,0.0,See the domain-generating notebook cell and assumption register.
+participants,treatment_action,string,0,0.0,See the domain-generating notebook cell and assumption register.
+participants,study_dropout,boolean,0,0.0,See the domain-generating notebook cell and assumption register.
+participants,study_dropout_day,Int64,2684,0.8946666666666667,See the domain-generating notebook cell and assumption register.
+participants,last_observable_study_day,int64,0,0.0,See the domain-generating notebook cell and assumption register.
+participants,endpoint_phq9,Int64,1102,0.36733333333333335,"PHQ-9-related field; see Cells 4, 18, 27 and 28."
+participants,endpoint_change_points,Int64,1102,0.36733333333333335,See the domain-generating notebook cell and assumption register.
+participants,endpoint_reduction_fraction,Float64,1102,0.36733333333333335,See the domain-generating notebook cell and assumption register.
+participants,response_group,string,0,0.0,Week-12 response class derived from observed PHQ-9.
+participants,remission_status,string,0,0.0,Whether observed week-12 PHQ-9 is 4 or lower.
+participants,early_improvement_status,string,0,0.0,See the domain-generating notebook cell and assumption register.
+participants,first_observed_full_response_week,Int64,2011,0.6703333333333333,See the domain-generating notebook cell and assumption register.
+participants,trajectory_group,string,0,0.0,Longitudinal group derived from observed PHQ-9 course.
+participants,instability_5_points_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+participants,instability_6_points_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+participants,instability_7_points_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+participants,instability_improvement_week,Int64,2840,0.9466666666666667,See the domain-generating notebook cell and assumption register.
+participants,instability_worsening_week,Int64,2840,0.9466666666666667,See the domain-generating notebook cell and assumption register.
+participants,post_remission_worsening_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+participants,observed_phq9_assessment_count,int64,0,0.0,Observation-status indicator or observed-data value.
+participants,observed_interim_assessment_count,int64,0,0.0,Observation-status indicator or observed-data value.
+participants,endpoint_phq9_missing_reason,string,1898,0.6326666666666667,Recorded reason the corresponding value is unobserved.
+participants,ema_observed_proportion,Float64,0,0.0,See the domain-generating notebook cell and assumption register.
+participants,sleep_observed_proportion,Float64,0,0.0,See the domain-generating notebook cell and assumption register.
+participants,activity_observed_proportion,Float64,0,0.0,See the domain-generating notebook cell and assumption register.
+participants,mobility_observed_proportion,Float64,0,0.0,See the domain-generating notebook cell and assumption register.
+participants,social_behavior_observed_proportion,Float64,0,0.0,See the domain-generating notebook cell and assumption register.
+participants,physiology_observed_proportion,Float64,0,0.0,See the domain-generating notebook cell and assumption register.
+participants,rmssd_observed_proportion,Float64,0,0.0,See the domain-generating notebook cell and assumption register.
+participants,treatment_execution_record_observed_proportion,Float64,0,0.0,See the domain-generating notebook cell and assumption register.
+participants,life_event_assessment_observed_proportion,Float64,0,0.0,See the domain-generating notebook cell and assumption register.
+phq9_assessments,participant_id,string,0,0.0,Unique identifier for a synthetic participant.
+phq9_assessments,assessment_week,int64,0,0.0,Scheduled PHQ-9 assessment week.
+phq9_assessments,study_day,int64,0,0.0,Integer day since baseline; baseline is day 0.
+phq9_assessments,calendar_date,datetime64[us],0,0.0,See the domain-generating notebook cell and assumption register.
+phq9_assessments,phq9_score,Int64,6102,0.2905714285714286,Observed integer PHQ-9 total; blank means unobserved.
+phq9_assessments,phq9_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+phq9_assessments,phq9_missing_reason,string,14898,0.7094285714285714,Recorded reason the corresponding value is unobserved.
+ema_daily,participant_id,string,0,0.0,Unique identifier for a synthetic participant.
+ema_daily,study_day,int64,0,0.0,Integer day since baseline; baseline is day 0.
+ema_daily,calendar_date,datetime64[us],0,0.0,See the domain-generating notebook cell and assumption register.
+ema_daily,prompt_number,int64,0,0.0,See the domain-generating notebook cell and assumption register.
+ema_daily,ema_depressed_mood,Int64,84295,0.3345039682539683,See the domain-generating notebook cell and assumption register.
+ema_daily,ema_loss_of_interest,Int64,84295,0.3345039682539683,See the domain-generating notebook cell and assumption register.
+ema_daily,ema_low_energy,Int64,84295,0.3345039682539683,See the domain-generating notebook cell and assumption register.
+ema_daily,ema_perceived_stress,Int64,84295,0.3345039682539683,See the domain-generating notebook cell and assumption register.
+ema_daily,ema_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+ema_daily,ema_missing_reason,string,167705,0.6654960317460318,Recorded reason the corresponding value is unobserved.
+ema_dynamics,participant_id,str,0,0.0,Unique identifier for a synthetic participant.
+ema_dynamics,ema_item,str,0,0.0,See the domain-generating notebook cell and assumption register.
+ema_dynamics,observed_count,int64,0,0.0,Observation-status indicator or observed-data value.
+ema_dynamics,participant_mean,float64,20,0.0016666666666666668,See the domain-generating notebook cell and assumption register.
+ema_dynamics,within_person_sd,float64,56,0.004666666666666667,See the domain-generating notebook cell and assumption register.
+ema_dynamics,consecutive_pair_count,int64,0,0.0,See the domain-generating notebook cell and assumption register.
+ema_dynamics,rmssd_consecutive_days_only,float64,84,0.007,See the domain-generating notebook cell and assumption register.
+ema_dynamics,lag1_autocorrelation_consecutive_days_only,float64,223,0.018583333333333334,See the domain-generating notebook cell and assumption register.
+ema_dynamics,linear_slope_per_day,float64,100,0.008333333333333333,See the domain-generating notebook cell and assumption register.
+ema_dynamics,data_stage,str,0,0.0,See the domain-generating notebook cell and assumption register.
+sleep_daily,participant_id,string,0,0.0,Unique identifier for a synthetic participant.
+sleep_daily,study_day,int64,0,0.0,Integer day since baseline; baseline is day 0.
+sleep_daily,study_week,int64,0,0.0,Study week derived from study day.
+sleep_daily,calendar_date,datetime64[us],0,0.0,See the domain-generating notebook cell and assumption register.
+sleep_daily,total_sleep_min,Int64,41559,0.16491666666666666,See the domain-generating notebook cell and assumption register.
+sleep_daily,sleep_efficiency,Float64,41559,0.16491666666666666,See the domain-generating notebook cell and assumption register.
+sleep_daily,WASO_min,Int64,41559,0.16491666666666666,See the domain-generating notebook cell and assumption register.
+sleep_daily,sleep_midpoint_hour,Float64,41559,0.16491666666666666,See the domain-generating notebook cell and assumption register.
+sleep_daily,sleep_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+sleep_daily,sleep_missing_reason,string,210441,0.8350833333333333,Recorded reason the corresponding value is unobserved.
+sleep_weekly,participant_id,string,0,0.0,Unique identifier for a synthetic participant.
+sleep_weekly,study_week,int64,0,0.0,Study week derived from study day.
+sleep_weekly,valid_sleep_nights,Int64,0,0.0,See the domain-generating notebook cell and assumption register.
+sleep_weekly,sleep_midpoint_mean_hour,Float64,2186,0.06072222222222222,See the domain-generating notebook cell and assumption register.
+sleep_weekly,sleep_midpoint_variability_min,Float64,2186,0.06072222222222222,See the domain-generating notebook cell and assumption register.
+sleep_weekly,weekly_sleep_summary_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+sleep_weekly,weekly_sleep_missing_reason,string,33814,0.9392777777777778,Recorded reason the corresponding value is unobserved.
+activity_daily,participant_id,string,0,0.0,Unique identifier for a synthetic participant.
+activity_daily,study_day,int64,0,0.0,Integer day since baseline; baseline is day 0.
+activity_daily,study_week,int64,0,0.0,Study week derived from study day.
+activity_daily,calendar_date,datetime64[us],0,0.0,See the domain-generating notebook cell and assumption register.
+activity_daily,daily_step_count,Int64,41559,0.16491666666666666,See the domain-generating notebook cell and assumption register.
+activity_daily,sedentary_min,Int64,41559,0.16491666666666666,See the domain-generating notebook cell and assumption register.
+activity_daily,activity_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+activity_daily,activity_missing_reason,string,210441,0.8350833333333333,Recorded reason the corresponding value is unobserved.
+mobility_daily,participant_id,string,0,0.0,Unique identifier for a synthetic participant.
+mobility_daily,study_day,int64,0,0.0,Integer day since baseline; baseline is day 0.
+mobility_daily,study_week,int64,0,0.0,Study week derived from study day.
+mobility_daily,calendar_date,datetime64[us],0,0.0,See the domain-generating notebook cell and assumption register.
+mobility_daily,time_at_home_min,Int64,58753,0.2331468253968254,Observed daily minutes inferred at home.
+mobility_daily,time_away_from_home_min,Int64,58753,0.2331468253968254,Observed daily minutes not inferred at home.
+mobility_daily,normalized_location_entropy,Float64,58753,0.2331468253968254,Observed normalized Shannon entropy of time across inferred locations.
+mobility_daily,mobility_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+mobility_daily,mobility_missing_reason,string,193247,0.7668531746031746,Recorded reason the corresponding value is unobserved.
+mobility_rolling_daily,participant_id,string,0,0.0,Unique identifier for a synthetic participant.
+mobility_rolling_daily,study_day,int64,0,0.0,Integer day since baseline; baseline is day 0.
+mobility_rolling_daily,study_week,int64,0,0.0,Study week derived from study day.
+mobility_rolling_daily,calendar_date,datetime64[us],0,0.0,See the domain-generating notebook cell and assumption register.
+mobility_rolling_daily,time_at_home_min,Int64,58753,0.2331468253968254,Observed daily minutes inferred at home.
+mobility_rolling_daily,time_away_from_home_min,Int64,58753,0.2331468253968254,Observed daily minutes not inferred at home.
+mobility_rolling_daily,normalized_location_entropy,Float64,58753,0.2331468253968254,Observed normalized Shannon entropy of time across inferred locations.
+mobility_rolling_daily,mobility_days_expected_7d,int64,0,0.0,Number of calendar days expected in this trailing summary.
+mobility_rolling_daily,time_at_home_min_7d_mean,float64,12677,0.050305555555555555,Trailing observed daily mean ending on this study day; future data are not used.
+mobility_rolling_daily,time_at_home_min_observed_days_7d,int64,0,0.0,Number of observed daily values contributing to this trailing summary.
+mobility_rolling_daily,time_at_home_min_complete_window_7d,bool,0,0.0,Whether all expected daily values were observed in this trailing window.
+mobility_rolling_daily,time_away_from_home_min_7d_mean,float64,12677,0.050305555555555555,Trailing observed daily mean ending on this study day; future data are not used.
+mobility_rolling_daily,time_away_from_home_min_observed_days_7d,int64,0,0.0,Number of observed daily values contributing to this trailing summary.
+mobility_rolling_daily,time_away_from_home_min_complete_window_7d,bool,0,0.0,Whether all expected daily values were observed in this trailing window.
+mobility_rolling_daily,normalized_location_entropy_7d_mean,float64,12677,0.050305555555555555,Trailing observed daily mean ending on this study day; future data are not used.
+mobility_rolling_daily,normalized_location_entropy_observed_days_7d,int64,0,0.0,Number of observed daily values contributing to this trailing summary.
+mobility_rolling_daily,normalized_location_entropy_complete_window_7d,bool,0,0.0,Whether all expected daily values were observed in this trailing window.
+mobility_rolling_daily,mobility_days_expected_14d,int64,0,0.0,Number of calendar days expected in this trailing summary.
+mobility_rolling_daily,time_at_home_min_14d_mean,float64,10646,0.04224603174603175,Trailing observed daily mean ending on this study day; future data are not used.
+mobility_rolling_daily,time_at_home_min_observed_days_14d,int64,0,0.0,Number of observed daily values contributing to this trailing summary.
+mobility_rolling_daily,time_at_home_min_complete_window_14d,bool,0,0.0,Whether all expected daily values were observed in this trailing window.
+mobility_rolling_daily,time_away_from_home_min_14d_mean,float64,10646,0.04224603174603175,Trailing observed daily mean ending on this study day; future data are not used.
+mobility_rolling_daily,time_away_from_home_min_observed_days_14d,int64,0,0.0,Number of observed daily values contributing to this trailing summary.
+mobility_rolling_daily,time_away_from_home_min_complete_window_14d,bool,0,0.0,Whether all expected daily values were observed in this trailing window.
+mobility_rolling_daily,normalized_location_entropy_14d_mean,float64,10646,0.04224603174603175,Trailing observed daily mean ending on this study day; future data are not used.
+mobility_rolling_daily,normalized_location_entropy_observed_days_14d,int64,0,0.0,Number of observed daily values contributing to this trailing summary.
+mobility_rolling_daily,normalized_location_entropy_complete_window_14d,bool,0,0.0,Whether all expected daily values were observed in this trailing window.
+social_behavior_daily,participant_id,string,0,0.0,Unique identifier for a synthetic participant.
+social_behavior_daily,study_day,int64,0,0.0,Integer day since baseline; baseline is day 0.
+social_behavior_daily,study_week,int64,0,0.0,Study week derived from study day.
+social_behavior_daily,calendar_date,datetime64[us],0,0.0,See the domain-generating notebook cell and assumption register.
+social_behavior_daily,incoming_call_count,Int64,85337,0.3386388888888889,See the domain-generating notebook cell and assumption register.
+social_behavior_daily,outgoing_call_count,Int64,85337,0.3386388888888889,See the domain-generating notebook cell and assumption register.
+social_behavior_daily,incoming_call_duration_min,Int64,85337,0.3386388888888889,See the domain-generating notebook cell and assumption register.
+social_behavior_daily,outgoing_call_duration_min,Int64,85337,0.3386388888888889,See the domain-generating notebook cell and assumption register.
+social_behavior_daily,social_behavior_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+social_behavior_daily,social_behavior_missing_reason,string,166663,0.6613611111111111,Recorded reason the corresponding value is unobserved.
+physiology_daily,participant_id,string,0,0.0,Unique identifier for a synthetic participant.
+physiology_daily,study_day,int64,0,0.0,Integer day since baseline; baseline is day 0.
+physiology_daily,study_week,int64,0,0.0,Study week derived from study day.
+physiology_daily,calendar_date,datetime64[us],0,0.0,See the domain-generating notebook cell and assumption register.
+physiology_daily,resting_heart_rate_bpm,Float64,41559,0.16491666666666666,See the domain-generating notebook cell and assumption register.
+physiology_daily,heart_rate_variability_rmssd_ms,Float64,62586,0.24835714285714286,See the domain-generating notebook cell and assumption register.
+physiology_daily,physiology_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+physiology_daily,rmssd_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+physiology_daily,physiology_missing_reason,string,210441,0.8350833333333333,Recorded reason the corresponding value is unobserved.
+physiology_daily,rmssd_missing_reason,string,189414,0.7516428571428572,Recorded reason the corresponding value is unobserved.
+treatment_execution_daily,participant_id,string,0,0.0,Unique identifier for a synthetic participant.
+treatment_execution_daily,study_day,int64,0,0.0,Integer day since baseline; baseline is day 0.
+treatment_execution_daily,calendar_date,datetime64[us],0,0.0,See the domain-generating notebook cell and assumption register.
+treatment_execution_daily,initial_treatment_type,string,13554,0.053785714285714284,See the domain-generating notebook cell and assumption register.
+treatment_execution_daily,active_treatment_type,string,13554,0.053785714285714284,See the domain-generating notebook cell and assumption register.
+treatment_execution_daily,medication_component_prescribed,boolean,13554,0.053785714285714284,See the domain-generating notebook cell and assumption register.
+treatment_execution_daily,medication_dose_scheduled,boolean,13554,0.053785714285714284,See the domain-generating notebook cell and assumption register.
+treatment_execution_daily,medication_correct_dose_taken,Int64,98017,0.3889563492063492,See the domain-generating notebook cell and assumption register.
+treatment_execution_daily,psychotherapy_component_prescribed,boolean,13554,0.053785714285714284,See the domain-generating notebook cell and assumption register.
+treatment_execution_daily,psychotherapy_session_scheduled,boolean,13554,0.053785714285714284,See the domain-generating notebook cell and assumption register.
+treatment_execution_daily,psychotherapy_session_number,Int64,227811,0.9040119047619047,See the domain-generating notebook cell and assumption register.
+treatment_execution_daily,psychotherapy_session_attended,Int64,230248,0.9136825396825397,See the domain-generating notebook cell and assumption register.
+treatment_execution_daily,psychotherapy_dropout_event,Int64,230248,0.9136825396825397,See the domain-generating notebook cell and assumption register.
+treatment_execution_daily,psychotherapy_permanently_discontinued,string,83667,0.3320119047619048,See the domain-generating notebook cell and assumption register.
+treatment_execution_daily,component_added_after_review,boolean,13554,0.053785714285714284,See the domain-generating notebook cell and assumption register.
+treatment_execution_daily,study_active,boolean,0,0.0,See the domain-generating notebook cell and assumption register.
+treatment_execution_daily,treatment_execution_record_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+treatment_execution_daily,treatment_record_missing_reason,string,215068,0.8534444444444444,Recorded reason the corresponding value is unobserved.
+treatment_reviews_interim,review_week,int64,0,0.0,Scheduled treatment-review week.
+treatment_reviews_interim,review_day,int64,0,0.0,See the domain-generating notebook cell and assumption register.
+treatment_reviews_interim,treatment_change_effective_day,Int64,580,0.09666666666666666,See the domain-generating notebook cell and assumption register.
+treatment_reviews_interim,baseline_phq9,Int64,580,0.09666666666666666,"PHQ-9-related field; see Cells 4, 18, 27 and 28."
+treatment_reviews_interim,review_phq9,Int64,2130,0.355,"PHQ-9-related field; see Cells 4, 18, 27 and 28."
+treatment_reviews_interim,proportional_reduction,Float64,2130,0.355,See the domain-generating notebook cell and assumption register.
+treatment_reviews_interim,treatment_execution_concern,boolean,580,0.09666666666666666,See the domain-generating notebook cell and assumption register.
+treatment_reviews_interim,review_action,string,580,0.09666666666666666,See the domain-generating notebook cell and assumption register.
+treatment_reviews_interim,review_reason,string,580,0.09666666666666666,See the domain-generating notebook cell and assumption register.
+treatment_reviews_interim,decision_basis,string,580,0.09666666666666666,See the domain-generating notebook cell and assumption register.
+treatment_reviews_interim,treatment_type_before_review,string,580,0.09666666666666666,See the domain-generating notebook cell and assumption register.
+treatment_reviews_interim,treatment_type_after_review,string,580,0.09666666666666666,See the domain-generating notebook cell and assumption register.
+treatment_reviews_interim,adherence_support_started,boolean,580,0.09666666666666666,See the domain-generating notebook cell and assumption register.
+treatment_reviews_interim,participant_id,string,0,0.0,Unique identifier for a synthetic participant.
+treatment_reviews_interim,cumulative_medication_correct_dose_proportion,Float64,2318,0.3863333333333333,See the domain-generating notebook cell and assumption register.
+treatment_reviews_interim,psychotherapy_dropped_out_before_review,boolean,580,0.09666666666666666,See the domain-generating notebook cell and assumption register.
+treatment_reviews_interim,review_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+treatment_reviews_interim,review_missing_reason,string,5420,0.9033333333333333,Recorded reason the corresponding value is unobserved.
+treatment_reviews_interim,review_phq9_withheld_research_phq9_missing,boolean,0,0.0,"PHQ-9-related field; see Cells 4, 18, 27 and 28."
+treatment_review_week12,participant_id,string,0,0.0,Unique identifier for a synthetic participant.
+treatment_review_week12,review_week,int64,0,0.0,Scheduled treatment-review week.
+treatment_review_week12,review_day,int64,0,0.0,See the domain-generating notebook cell and assumption register.
+treatment_review_week12,review_date,object,0,0.0,See the domain-generating notebook cell and assumption register.
+treatment_review_week12,review_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+treatment_review_week12,review_missing_reason,string,2525,0.8416666666666667,Recorded reason the corresponding value is unobserved.
+treatment_review_week12,baseline_phq9_at_review,Int64,475,0.15833333333333333,"PHQ-9-related field; see Cells 4, 18, 27 and 28."
+treatment_review_week12,endpoint_phq9_at_review,Int64,1191,0.397,"PHQ-9-related field; see Cells 4, 18, 27 and 28."
+treatment_review_week12,endpoint_phq9_missing_reason,string,2284,0.7613333333333333,Recorded reason the corresponding value is unobserved.
+treatment_review_week12,active_treatment_type_at_review,string,475,0.15833333333333333,See the domain-generating notebook cell and assumption register.
+treatment_review_week12,component_added_after_interim_review,boolean,475,0.15833333333333333,See the domain-generating notebook cell and assumption register.
+treatment_review_week12,medication_scheduled_days,Int64,475,0.15833333333333333,See the domain-generating notebook cell and assumption register.
+treatment_review_week12,medication_observed_days,Int64,475,0.15833333333333333,See the domain-generating notebook cell and assumption register.
+treatment_review_week12,observed_medication_execution_fraction,Float64,949,0.31633333333333336,Observation-status indicator or observed-data value.
+treatment_review_week12,medication_record_coverage,Float64,949,0.31633333333333336,See the domain-generating notebook cell and assumption register.
+treatment_review_week12,possible_medication_execution_concern,boolean,1009,0.3363333333333333,See the domain-generating notebook cell and assumption register.
+treatment_review_week12,possible_psychotherapy_execution_concern,boolean,1028,0.3426666666666667,See the domain-generating notebook cell and assumption register.
+treatment_review_week12,endpoint_worsening_after_observed_improvement,boolean,1191,0.397,See the domain-generating notebook cell and assumption register.
+treatment_review_week12,week12_treatment_review_decision,string,2873,0.9576666666666667,See the domain-generating notebook cell and assumption register.
+treatment_review_week12,week12_treatment_review_reason,string,1194,0.398,See the domain-generating notebook cell and assumption register.
+treatment_review_week12,decision_status,string,0,0.0,See the domain-generating notebook cell and assumption register.
+treatment_review_week12,options_to_discuss,string,1191,0.397,See the domain-generating notebook cell and assumption register.
+life_event_assessments_daily,participant_id,string,0,0.0,Unique identifier for a synthetic participant.
+life_event_assessments_daily,study_day,int64,0,0.0,Integer day since baseline; baseline is day 0.
+life_event_assessments_daily,calendar_date,datetime64[us],0,0.0,See the domain-generating notebook cell and assumption register.
+life_event_assessments_daily,reported_life_event_count,Int64,84295,0.3345039682539683,See the domain-generating notebook cell and assumption register.
+life_event_assessments_daily,life_event_assessment_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+life_event_assessments_daily,life_event_missing_reason,string,167705,0.6654960317460318,Recorded reason the corresponding value is unobserved.
+life_event_assessments_daily,reported_life_event_onset_flag,Int64,84295,0.3345039682539683,See the domain-generating notebook cell and assumption register.
+life_events_reported,participant_id,string,0,0.0,Unique identifier for a synthetic participant.
+life_events_reported,event_id,string,0,0.0,See the domain-generating notebook cell and assumption register.
+life_events_reported,event_number,int64,0,0.0,See the domain-generating notebook cell and assumption register.
+life_events_reported,study_day,int64,0,0.0,Integer day since baseline; baseline is day 0.
+life_events_reported,calendar_date,datetime64[us],0,0.0,See the domain-generating notebook cell and assumption register.
+life_events_reported,life_event_definition,string,0,0.0,See the domain-generating notebook cell and assumption register.
+observation_status_daily,participant_id,string,0,0.0,Unique identifier for a synthetic participant.
+observation_status_daily,study_day,int64,0,0.0,Integer day since baseline; baseline is day 0.
+observation_status_daily,study_week,int64,0,0.0,Study week derived from study day.
+observation_status_daily,calendar_date,datetime64[us],0,0.0,See the domain-generating notebook cell and assumption register.
+observation_status_daily,study_active,boolean,0,0.0,See the domain-generating notebook cell and assumption register.
+observation_status_daily,wearable_data_available,boolean,0,0.0,See the domain-generating notebook cell and assumption register.
+observation_status_daily,phone_data_available,boolean,0,0.0,See the domain-generating notebook cell and assumption register.
+observation_status_daily,sleep_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+observation_status_daily,activity_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+observation_status_daily,mobility_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+observation_status_daily,social_behavior_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+observation_status_daily,physiology_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+observation_status_daily,rmssd_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+observation_status_daily,ema_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+observation_status_daily,treatment_execution_record_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+observation_status_daily,life_event_assessment_observed,boolean,0,0.0,Observation-status indicator or observed-data value.
+observation_status_daily,sleep_missing_reason,string,210441,0.8350833333333333,Recorded reason the corresponding value is unobserved.
+observation_status_daily,activity_missing_reason,string,210441,0.8350833333333333,Recorded reason the corresponding value is unobserved.
+observation_status_daily,mobility_missing_reason,string,193247,0.7668531746031746,Recorded reason the corresponding value is unobserved.
+observation_status_daily,social_behavior_missing_reason,string,166663,0.6613611111111111,Recorded reason the corresponding value is unobserved.
+observation_status_daily,physiology_missing_reason,string,210441,0.8350833333333333,Recorded reason the corresponding value is unobserved.
+observation_status_daily,rmssd_missing_reason,string,189414,0.7516428571428572,Recorded reason the corresponding value is unobserved.
+observation_status_daily,ema_missing_reason,string,167705,0.6654960317460318,Recorded reason the corresponding value is unobserved.
+observation_status_daily,treatment_record_missing_reason,string,215068,0.8534444444444444,Recorded reason the corresponding value is unobserved.
+observation_status_daily,life_event_missing_reason,string,167705,0.6654960317460318,Recorded reason the corresponding value is unobserved.
+modality_completeness,participant_id,string,0,0.0,Unique identifier for a synthetic participant.
+modality_completeness,ema_observed_proportion,Float64,0,0.0,See the domain-generating notebook cell and assumption register.
+modality_completeness,sleep_observed_proportion,Float64,0,0.0,See the domain-generating notebook cell and assumption register.
+modality_completeness,activity_observed_proportion,Float64,0,0.0,See the domain-generating notebook cell and assumption register.
+modality_completeness,mobility_observed_proportion,Float64,0,0.0,See the domain-generating notebook cell and assumption register.
+modality_completeness,social_behavior_observed_proportion,Float64,0,0.0,See the domain-generating notebook cell and assumption register.
+modality_completeness,physiology_observed_proportion,Float64,0,0.0,See the domain-generating notebook cell and assumption register.
+modality_completeness,rmssd_observed_proportion,Float64,0,0.0,See the domain-generating notebook cell and assumption register.
+modality_completeness,treatment_execution_record_observed_proportion,Float64,0,0.0,See the domain-generating notebook cell and assumption register.
+modality_completeness,life_event_assessment_observed_proportion,Float64,0,0.0,See the domain-generating notebook cell and assumption register.

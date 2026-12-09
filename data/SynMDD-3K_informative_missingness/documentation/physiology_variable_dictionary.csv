@@ -1,0 +1,3 @@
+variable_name,measurement_frequency,measurement_context,device_source,unit,definition,minimum,maximum,validated_mdd_biomarker,used_for_response_classification
+resting_heart_rate_bpm,daily,simulated_daily_quality_controlled_5_min_quiet_resting_summary,simulated_wearable_resting_summary,beats_per_minute,Average heart rate during a simulated quality-controlled five-minute quiet-resting measurement.,35.0,140.0,False,False
+heart_rate_variability_rmssd_ms,daily,simulated_daily_quality_controlled_5_min_quiet_resting_summary,simulated_wearable_interbeat_interval_summary,milliseconds,Root mean square of successive differences between normal interbeat intervals during the resting summary.,3.0,200.0,False,False

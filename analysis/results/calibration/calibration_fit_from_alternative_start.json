@@ -1,0 +1,114 @@
+{
+ "mode": "fit",
+ "start": [
+  0.35,
+  1.1,
+  0.5,
+  0.3,
+  0.1,
+  10.0
+ ],
+ "frozen": {
+  "CALIBRATED_MONOTHERAPY_PROPORTIONAL_EFFECT": 0.4088,
+  "CALIBRATED_COMBINED_TO_MONOTHERAPY_EFFECT_RATIO": 1.1456,
+  "CALIBRATED_TREATMENT_SENSITIVITY_LOG_SD": 0.6491,
+  "CALIBRATED_TREATMENT_SENSITIVITY_COMPONENT_CORRELATION": 0.3116,
+  "CALIBRATED_DETERIORATION_EPISODE_PROBABILITY": 0.1391,
+  "CALIBRATED_DETERIORATION_EPISODE_PEAK_POINTS": 12.8142
+ },
+ "iterations": [
+  {
+   "iteration": 0,
+   "parameters": [
+    0.35,
+    1.1,
+    0.5,
+    0.3,
+    0.1,
+    10.0
+   ],
+   "metrics": {
+    "response": 0.23405555555555554,
+    "remission": 0.06949999999999999,
+    "response_rr": 1.1672454495947893,
+    "remission_rr": 0.9846995461766777,
+    "deterioration": 0.021111111111111112,
+    "deterioration_without_care": 0.08222222222222221
+   }
+  },
+  {
+   "iteration": 1,
+   "parameters": [
+    0.411663,
+    1.107127,
+    0.602663,
+    0.524705,
+    0.154151,
+    11.71506
+   ],
+   "metrics": {
+    "response": 0.3037222222222223,
+    "remission": 0.12538888888888888,
+    "response_rr": 1.176044257627509,
+    "remission_rr": 1.166795162565814,
+    "deterioration": 0.04516666666666667,
+    "deterioration_without_care": 0.12833333333333335
+   }
+  },
+  {
+   "iteration": 2,
+   "parameters": [
+    0.409269,
+    1.145783,
+    0.631587,
+    0.1967,
+    0.148424,
+    12.486302
+   ],
+   "metrics": {
+    "response": 0.31072222222222223,
+    "remission": 0.1271111111111111,
+    "response_rr": 1.2798117357466507,
+    "remission_rr": 1.19342626072571,
+    "deterioration": 0.049555555555555554,
+    "deterioration_without_care": 0.1302222222222222
+   }
+  },
+  {
+   "iteration": 3,
+   "parameters": [
+    0.408823,
+    1.145626,
+    0.649109,
+    0.311598,
+    0.139138,
+    12.814209
+   ],
+   "metrics": {
+    "response": 0.3126111111111111,
+    "remission": 0.13194444444444445,
+    "response_rr": 1.261905638844348,
+    "remission_rr": 1.2229287377378377,
+    "deterioration": 0.05272222222222222,
+    "deterioration_without_care": 0.12505555555555556
+   }
+  }
+ ],
+ "calibration_seeds": [
+  9001,
+  9002,
+  9003,
+  9004,
+  9005,
+  9006
+ ],
+ "targets": {
+  "response": 0.31,
+  "remission": 0.13,
+  "response_rr": 1.26,
+  "remission_rr": 1.225,
+  "deterioration": 0.05,
+  "deterioration_without_care": 0.125
+ },
+ "runtime_seconds": 2368
+}

@@ -1,0 +1,7 @@
+parameter,lower_scenario,base_case,upper_scenario,reason
+STEP_COUNT_REFERENCE_MEAN,3500.0,5000.0,6500.0,Published MDD samples report heterogeneous daily step means.
+STEP_SYMPTOM_LOG_EFFECT_ABSOLUTE_VALUE,0.0,0.025,0.05,The daily symptom-to-step coefficient is operational.
+COMPLETE_DATA_SEDENTARY_MEAN_TARGET_MIN,451.0,510.0,577.0,Schuch et al. (2017) pooled MDD estimate and its published 95% confidence limits; cohort-level scenario targets only.
+SEDENTARY_SYMPTOM_LOGIT_EFFECT_PER_POINT,0.0,0.03,0.06,The daily symptom-to-sedentary coefficient is operational.
+STEP_SHARED_DAILY_LOG_EFFECT,0.0,0.25,0.5,Controls non-deterministic daily coupling between activity measures.
+STEP_WEEKEND_BETWEEN_PERSON_LOG_SD,0.0,0.12,0.25,No universal weekend activity direction is assumed.

@@ -1,0 +1,19 @@
+table_name,data_layer,unit_of_observation,primary_key,rows,columns,description
+participants,analysis,participant,participant_id,3000,42,"Baseline, treatment, follow-up and observed outcomes."
+phq9_assessments,analysis,participant-assessment,participant_id | assessment_week,21000,7,Scheduled observed PHQ-9 totals.
+ema_daily,analysis,participant-day,participant_id | study_day,252000,10,Observed daily EMA measurements.
+ema_dynamics,analysis,participant-item,participant_id | ema_item,12000,10,Participant-level EMA dynamics.
+sleep_daily,analysis,participant-day,participant_id | study_day,252000,10,Observed daily sleep measurements.
+sleep_weekly,analysis,participant-week,participant_id | study_week,36000,7,Weekly observed-sleep summaries.
+activity_daily,analysis,participant-day,participant_id | study_day,252000,8,Observed daily activity measurements.
+mobility_daily,analysis,participant-day,participant_id | study_day,252000,9,Observed daily mobility measurements.
+mobility_rolling_daily,analysis,participant-day,participant_id | study_day,252000,27,Trailing 7-day and 14-day observed mobility summaries with data-availability fields.
+social_behavior_daily,analysis,participant-day,participant_id | study_day,252000,10,Observed communication metadata.
+physiology_daily,analysis,participant-day,participant_id | study_day,252000,10,Observed resting cardiovascular summaries.
+treatment_execution_daily,analysis,participant-day,participant_id | study_day,252000,18,Observed treatment-execution records.
+treatment_reviews_interim,analysis,participant-review,participant_id | review_week,6000,19,Observed week-4 and week-8 reviews.
+treatment_review_week12,analysis,participant-review,participant_id | review_week,3000,22,Documentation-only week-12 review.
+life_event_assessments_daily,analysis,participant-day,participant_id | study_day,252000,7,Observed life-event assessment status.
+life_events_reported,analysis,reported-event,event_id,480,6,Reported adverse life events.
+observation_status_daily,analysis,participant-day,participant_id | study_day,252000,25,Daily modality observation status.
+modality_completeness,analysis,participant,participant_id,3000,10,Participant-level modality availability.

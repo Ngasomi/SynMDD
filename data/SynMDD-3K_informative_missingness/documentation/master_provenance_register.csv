@@ -1,0 +1,53 @@
+parameter,notebook_object,value,unit,cell,category,source,verified_against_source,note
+Cohort size,N_PARTICIPANTS,3000,participants,3,D,,not_applicable,No formal sample-size calculation.
+Release seed,SEED,42,,3,D,,not_applicable,18 independent random streams.
+Baseline eligibility minimum,BASELINE_PHQ9_MIN,10,PHQ-9 points,4,D,,not_applicable,Actively symptomatic cohort.
+Baseline target mean,TARGET_BASELINE_PHQ9_MEAN,17.5,PHQ-9 points,4,L,"Lewis et al. 2022, Psychiatr Serv 73(10):1094-1101 (17.6, SD 4.4)",yes,Approximation; diagnosis not confirmed in source.
+Baseline target SD,TARGET_BASELINE_PHQ9_SD,4.5,PHQ-9 points,4,L,Lewis et al. 2022,yes,Approximation of SD 4.4.
+Baseline normal location,BASELINE_NORMAL_LOCATION,16.5,PHQ-9 points,4,M,,not_applicable,"Tuned so truncated, rounded scores hit the targets."
+Baseline normal scale,BASELINE_NORMAL_SCALE,6.4,PHQ-9 points,4,M,,not_applicable,As above.
+Response threshold,PHQ9_RESPONSE_THRESHOLD,0.5,proportion,4,L,Standard definition (at least 50% reduction),not_applicable,Convention.
+Partial response threshold,PHQ9_PARTIAL_RESPONSE_THRESHOLD,0.25,proportion,4,D,,not_applicable,Explicitly operational.
+Remission maximum,PHQ9_REMISSION_MAX,4,PHQ-9 points,4,L,Standard definition (PHQ-9 below 5),not_applicable,Convention.
+Early improvement threshold,PHQ9_EARLY_IMPROVEMENT_THRESHOLD,0.2,proportion,4,L,"Szegedi et al. 2009, J Clin Psychiatry 70(3):344-353",yes,HAM-D-17 within 2 weeks in the source; PHQ-9 at week 2 or 4 here.
+Meaningful change,PHQ9_MEANINGFUL_CHANGE_MIN,5,PHQ-9 points,4,L,"Lowe et al. 2004, Med Care 42(12):1194-1201",yes,Depressive disorders incl. dysthymia.
+Reliable change,PHQ9_RELIABLE_CHANGE_MIN,6,PHQ-9 points,4,M,"Wang et al. 2026, BMJ 394:e100119 (MDC95 5.72)",yes,Chosen to exceed the MDC95.
+Treatment allocation probabilities,TREATMENT_PROBABILITY_MATRIX,"{'phq9_10_15': {'psychotherapy': 0.5, 'antidepressant_medication': 0.4, 'combined_medication_psychotherapy': 0.1}, 'phq9_16_20': {'psychotherapy': 0.3, 'antidepressant_medication': 0.35, 'combined_medication_psychotherapy': 0.35}, 'phq9_21_27': {'psychotherapy': 0.1, 'antidepressant_medication': 0.2, 'combined_medication_psychotherapy': 0.7}}",probability,9,D,Framing informed by NICE NG222,not_applicable,Values operational; experts informed the structure qualitatively.
+Severity stratum boundary 15/16,,see cell,PHQ-9 points,9,L,NICE NG222,yes,Less severe depression = PHQ-9 below 16.
+Medication adherent proportion target,TARGET_MEDICATION_ADHERENT_PATIENT_PROPORTION,0.58,proportion,12,C,Halkjaer-Lassen et al. 2025 (42% non-adherence),yes,Calibrated by bisection.
+Adherence threshold,MEDICATION_ADHERENCE_DEFINITION_THRESHOLD,0.8,proportion of doses,12,L,"Osterberg and Blaschke 2005, NEJM 353:487-497",yes,
+Psychotherapy dropout target,TARGET_PSYCHOTHERAPY_DROPOUT_PROPORTION,0.175,proportion,12,C,"Cooper and Conklin 2015, Clin Psychol Rev 40:57-65",yes,Calibrated by bisection.
+Life-event reference mean,REFERENCE_LIFE_EVENT_MEAN_12_MONTHS,1.25,events per 12 months,13,L,"Bifulco et al. 2019, JMIR Ment Health 6(1):e10675, Table 2",yes,Severe events; recurrent unipolar depression; retrospective.
+Life-event reference SD,REFERENCE_LIFE_EVENT_SD_12_MONTHS,1.73,events per 12 months,13,L,Bifulco et al. 2019,yes,
+Monotherapy proportional effect,CALIBRATED_MONOTHERAPY_PROPORTIONAL_EFFECT,0.4078,fraction of baseline,15,C,"Katzelnick et al. 2011 (response 31%, remission 13%)",yes,Jointly calibrated on seeds 9001-9006.
+Combined-to-monotherapy ratio,CALIBRATED_COMBINED_TO_MONOTHERAPY_EFFECT_RATIO,1.1475,ratio,15,C,"Cuijpers et al. 2020 (RR 1.26, 1.225)",yes,
+Treatment time course,NOMINAL_TREATMENT_EFFECT_TIME_COURSE_IS_OPERATIONAL,True,,15,D,,not_applicable,0.50 / 0.80 / 1.00 at weeks 4 / 8 / 12; slower and faster scenarios.
+Symptom half-life,SYMPTOM_HALF_LIFE_DAYS,7.0,days,16,D,,not_applicable,Scenarios 3 and 14.
+Daily persistence,DAILY_SYMPTOM_PERSISTENCE,0.9057236642639067,AR(1) coefficient,16,M,,not_applicable,0.5^(1/half-life).
+Daily innovation SD,DAILY_SYMPTOM_INNOVATION_SD,0.42386866361216424,latent SD,16,M,,not_applicable,sqrt(1 - persistence^2).
+Sensitivity log SD,CALIBRATED_TREATMENT_SENSITIVITY_LOG_SD,0.636,log scale,16,C,Katzelnick et al. 2011,yes,
+Sensitivity component correlation,CALIBRATED_TREATMENT_SENSITIVITY_COMPONENT_CORRELATION,0.4479,correlation,16,C,Cuijpers et al. 2020 (remission RR),yes,
+PHQ-9 observation error SD,PHQ9_OBSERVATION_ERROR_SD,2.0635973410138018,PHQ-9 points,16,M,Wang et al. 2026 (MDC95 5.72),yes,5.72 / (1.96 x sqrt 2).
+Deterioration probability,CALIBRATED_DETERIORATION_EPISODE_PROBABILITY,0.1431,probability,16,C,"Cuijpers et al. 2021, Acta Psychiatr Scand 144:288-299",yes,
+Deterioration peak,CALIBRATED_DETERIORATION_EPISODE_PEAK_POINTS,12.5706,PHQ-9 points,16,C,Cuijpers et al. 2021,yes,Shape operational.
+Adherence support odds ratio,ADHERENCE_ADJUSTMENT_ODDS_RATIO,1.62,odds ratio,17,L,"Gonzalez de Leon et al. 2022, BMC Psychiatry 22:487",yes,Applied to daily dose odds (assumption).
+Review action rules,,see cell,,17,E,Qualitative expert input; NICE and VA/DoD framing,not_applicable,'Adjust' and 'refer' have no numeric effect.
+EMA shared daily error SD,EMA_SHARED_DAILY_ERROR_SD,0.75,EMA points,20,D,,not_applicable,
+EMA item error SD,EMA_ITEM_SPECIFIC_ERROR_SD,1.0,EMA points,20,D,,not_applicable,
+EMA person offsets SD,EMA_PERSON_SHARED_OFFSET_SD,1.05,EMA points,20,D,"Context: Bauer et al. 2018, J Med Internet Res 20(6):e10001 (latent r = .80)",yes,Source sample not MDD-confirmed; scenarios 0 and 1.5.
+EMA stress life-event loading,EMA_STRESS_LIFE_EVENT_LOADING,0.5,,20,D,,not_applicable,
+Time in bed reference,TIME_IN_BED_REFERENCE_MIN,510.0,minutes,21,D,,not_applicable,
+Sleep efficiency reference,SLEEP_EFFICIENCY_REFERENCE,0.8,proportion,21,D,No MDD-specific descriptive source found,not_applicable,Sensitivity scenarios provided.
+Sedentary target mean,SEDENTARY_TARGET_MEAN_MIN,510.0,minutes,22,C,"Schuch et al. 2017, J Affect Disord 210:139-150",yes,
+Step count reference,STEP_COUNT_REFERENCE_MEAN,5000.0,steps per day,22,D,"Within MDD range: ReMAP 2026 (3,454); youth MDD Fitbit 2023 (8,269)",yes,"Scenarios 3,500 and 6,500."
+Weekday home-stay reference,HOME_STAY_WEEKDAY_REFERENCE_MIN,1254.0,minutes,23,C,"Laiou et al. 2022, JMIR mHealth uHealth 10(1):e28095",yes,
+Weekend home-stay reference,HOME_STAY_WEEKEND_REFERENCE_MIN,1338.0,minutes,23,C,Laiou et al. 2022,yes,
+Resting heart rate reference,RESTING_HEART_RATE_REFERENCE_MEAN_BPM,70.4,bpm,26,L,"Bottcher et al. 2024, Biomedicines 12(6):1268",yes,Treated MDD sample (antidepressants).
+RMSSD reference,RMSSD_REFERENCE_MEAN_MS,30.9,ms,26,L,Bottcher et al. 2024,yes,Treated sample; medication effect applied on top.
+Medication RMSSD effect,MEDICATION_RMSSD_LOG_EFFECT,-0.1499999999999999,log scale,26,L,Kemp et al. 2014 (ELSA-Brasil),yes,SSRI class.
+PHQ-9 availability while active,POSTBASELINE_PHQ9_TARGET_AVAILABILITY_ACTIVE,0.7,proportion,27,C,"White et al. 2024, RADAR-Engage, JMIR mHealth uHealth 12:e44214",yes,68-69% completion.
+Wearable availability while active,WEARABLE_TARGET_AVAILABILITY_ACTIVE,0.8809523809523809,proportion of days,27,C,"White et al. 2024 (74, SD 19.7, of 84 days)",yes,
+Study dropout target,STUDY_DROPOUT_TARGET_PROPORTION,0.1,proportion,27,D,,not_applicable,
+Phone availability,PHONE_TARGET_AVAILABILITY_ACTIVE,0.9,proportion,27,D,,not_applicable,
+Symptom effect on missingness (base case),,see cell,,27,D,,not_applicable,None; informative scenario defined.
+Delayed-response rule,TRAJECTORY_DELAYED_RESPONSE_RULE,relaxed,,28,D,,not_applicable,Strict rule reported as a sensitivity analysis.

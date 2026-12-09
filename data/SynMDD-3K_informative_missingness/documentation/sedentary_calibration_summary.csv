@@ -1,0 +1,4 @@
+metric,target_or_reference,generated_value,difference_generated_minus_target,calibration_tolerance_min,within_base_case_tolerance,interpretation
+complete_data_sedentary_mean_min,510.0,510.0,0.0,5.0,True,Complete data before device non-wear and other missingness.
+complete_data_sedentary_sd_min,,124.4226333368449,,,,Descriptive only; no directly comparable SD was used as a target.
+complete_data_mean_waking_min,,1038.617515873016,,,,"Derived as 1,440 minutes minus simulated total sleep time."

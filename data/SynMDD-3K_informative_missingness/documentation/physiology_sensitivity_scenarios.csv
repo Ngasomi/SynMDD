@@ -1,0 +1,8 @@
+parameter,lower_scenario,base_case,upper_scenario,reason
+RESTING_HEART_RATE_REFERENCE_MEAN_BPM,68.0,70.4,74.1,Small clinical samples report different resting means.
+RMSSD_REFERENCE_MEAN_MS,25.1,30.9,36.0,RMSSD is sensitive to cohort and measurement conditions.
+RHR_BETWEEN_PERSON_VARIANCE_PROPORTION,0.6,0.75,0.9,The cross-sectional anchor cannot identify within-person and between-person variance separately.
+RMSSD_BETWEEN_PERSON_VARIANCE_PROPORTION,0.55,0.7,0.85,The cross-sectional anchor cannot identify within-person and between-person variance separately.
+PHYSIOLOGY_SHARED_DAILY_AR1,0.4,0.65,0.8,Daily physiological persistence is operational.
+RHR_SYMPTOM_EFFECT_MEAN_BPM_PER_POINT,0.0,0.0,0.15,Tests a hypothesised positive symptom relationship without treating it as established in the base case.
+RMSSD_SYMPTOM_LOG_EFFECT_MEAN_PER_POINT,-0.015,0.0,0.0,Tests a hypothesised inverse symptom relationship without treating it as established in the base case.

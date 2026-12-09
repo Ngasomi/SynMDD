@@ -1,0 +1,37 @@
+{
+ "mode": "check",
+ "parameters": {
+  "CALIBRATED_MONOTHERAPY_PROPORTIONAL_EFFECT": 0.4078,
+  "CALIBRATED_COMBINED_TO_MONOTHERAPY_EFFECT_RATIO": 1.1475,
+  "CALIBRATED_TREATMENT_SENSITIVITY_LOG_SD": 0.636,
+  "CALIBRATED_TREATMENT_SENSITIVITY_COMPONENT_CORRELATION": 0.4479,
+  "CALIBRATED_DETERIORATION_EPISODE_PROBABILITY": 0.1431,
+  "CALIBRATED_DETERIORATION_EPISODE_PEAK_POINTS": 12.5706
+ },
+ "metrics": {
+  "response": 0.3088333333333333,
+  "remission": 0.1302222222222222,
+  "response_rr": 1.2521441484613993,
+  "remission_rr": 1.2195292242095903,
+  "deterioration": 0.05127777777777778,
+  "deterioration_without_care": 0.12561111111111112
+ },
+ "all_within_tolerance": true,
+ "calibration_seeds": [
+  9001,
+  9002,
+  9003,
+  9004,
+  9005,
+  9006
+ ],
+ "targets": {
+  "response": 0.31,
+  "remission": 0.13,
+  "response_rr": 1.26,
+  "remission_rr": 1.225,
+  "deterioration": 0.05,
+  "deterioration_without_care": 0.125
+ },
+ "runtime_seconds": 91
+}

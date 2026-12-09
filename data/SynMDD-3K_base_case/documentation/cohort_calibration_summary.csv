@@ -1,0 +1,8 @@
+metric,realized_value,reference_value,reference_lower,reference_upper,realized_minus_reference,assessment,relative_difference_from_reference
+baseline_phq9_mean,17.562666666666665,17.5,,,0.0626666666666651,descriptive_comparison_no_interval,0.003580952380952291
+baseline_phq9_sd,4.533165496504084,4.5,,,0.0331654965040844,descriptive_comparison_no_interval,0.007370110334240978
+week12_phq9_mean,11.670666666666667,12.6,,,-0.9293333333333322,descriptive_external_comparison_no_interval,-0.07375661375661367
+week12_phq9_sd,6.281562350568281,5.9,,,0.3815623505682808,external_check_not_calibrated_no_reference_interval,0.06467158484208149
+week12_mean_phq9_reduction,5.892,4.71,3.89,5.53,1.1820000000000004,external_anchor_comparison_outside_lewis_interval,0.25095541401273896
+week12_response_proportion_with_reviews,0.30933333333333335,0.31,0.08,0.55,-0.0006666666666666488,calibration_target_katzelnick_2011_bounds_are_practice_range,-0.0021505376344085445
+week12_remission_proportion_with_reviews,0.126,0.13,0.0,0.32,-0.0040000000000000036,calibration_target_katzelnick_2011_bounds_are_practice_range,-0.030769230769230795

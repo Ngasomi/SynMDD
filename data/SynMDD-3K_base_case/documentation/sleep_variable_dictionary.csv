@@ -1,0 +1,6 @@
+variable_name,measurement_frequency,device_source,unit,definition,minimum,maximum,validated_biomarker,used_for_response_classification
+total_sleep_min,daily,wearable_sleep_estimation,minutes,Estimated total sleep during the main sleep period.,180.0,720.0,False,False
+sleep_efficiency,daily,wearable_sleep_estimation,proportion,Total sleep divided by time in bed.,0.5,0.98,False,False
+WASO_min,daily,wearable_sleep_estimation,minutes,Minutes awake after initially falling asleep.,0.0,240.0,False,False
+sleep_midpoint_hour,daily,wearable_sleep_estimation,clock_hour_0_to_less_than_24,Circular clock time halfway through the main sleep period.,0.0,24.0,False,False
+sleep_midpoint_variability_min,weekly_derived,derived_from_daily_sleep_midpoint,circular_standard_deviation_minutes,Within-week variability in daily sleep midpoint.,0.0,,False,False

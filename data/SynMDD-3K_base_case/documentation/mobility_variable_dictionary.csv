@@ -1,0 +1,4 @@
+variable_name,measurement_frequency,device_source,unit,definition,minimum,maximum,validated_biomarker,used_for_response_classification
+time_at_home_min,daily,smartphone_geolocation_summary,minutes_per_24_hour_day,Minutes inferred at the participant-specific home location.,0.0,1440.0,False,False
+time_away_from_home_min,daily,smartphone_geolocation_summary,minutes_per_24_hour_day,"Minutes not inferred at home; calculated as 1,440 minus time at home.",0.0,1440.0,False,False
+normalized_location_entropy,daily,smartphone_geolocation_summary,normalized_index_0_to_1,Normalized Shannon entropy of time across inferred locations; higher values indicate more evenly distributed location time.,0.0,1.0,False,False

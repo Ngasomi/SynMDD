@@ -1,0 +1,7 @@
+parameter,lower_scenario,base_case,upper_scenario,reason
+HOME_STAY_WEEKDAY_REFERENCE_HOURS,18.0,20.9,22.0,Published home-stay distributions are population dependent.
+HOME_STAY_WEEKDAY_SYMPTOM_ASSOCIATION_MIN_PER_Z,0.0,10.0,20.0,A weak heterogeneous association with the hidden daily symptom state; not a published per-PHQ-point effect.
+HOME_STAY_MOBILITY_PROPENSITY_EFFECT_ABS_MIN_PER_Z,0.0,45.0,90.0,The hidden propensity effect is not empirically calibrated.
+HOME_STAY_DAILY_MOBILITY_EFFECT_ABS_MIN_PER_Z,30.0,60.0,90.0,Daily GPS mobility variability requires calibration.
+HOME_STAY_SHARED_ACTIVITY_EFFECT_ABS_MIN_PER_Z,0.0,10.0,20.0,Controls the modest connection with physical activity.
+OTHER_LOCATION_REFERENCE_RATE,1.0,2.0,3.0,The number of inferred locations is an internal assumption.

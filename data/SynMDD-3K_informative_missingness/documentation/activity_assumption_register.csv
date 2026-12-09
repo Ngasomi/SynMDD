@@ -1,0 +1,12 @@
+component,base_case_value,evidence_status,interpretation
+module role,secondary_longitudinal_monitoring_domain,prespecified_design_decision,Activity is secondary to PHQ-9 outcomes.
+response classification,prespecified_longitudinal_phq9_rules_only,prespecified_scientific_safeguard,Activity cannot determine response class.
+domain separation,True,prespecified_construct_definition,Activity measures movement volume; mobility measures geography.
+selected variables,"daily_step_count, sedentary_min",literature_and_expert_informed,Steps and sedentary time provide complementary information.
+step-count reference,5000.0,design_choice_within_published_mdd_range,"Between published MDD means of 3,454 (smartphone, ReMAP 2026) and 8,269 (Fitbit, youth MDD trial 2023)."
+sedentary construct,wearable_estimated_waking_sedentary_time_proxy,consensus_definition_with_measurement_limitation,The simulation does not directly measure posture or energy expenditure.
+complete-data sedentary mean target,510.0,literature_informed_cohort_calibration_target,510 minutes/day from Schuch et al. (2017); not an individual-level target or clinical threshold.
+internal sedentary proportion parameter,0.519222,calibrated_operational_parameter,Internal value selected to achieve the complete-data cohort mean target; not reported as scientific evidence.
+sleep connection,sleep_used_only_to_bound_waking_minutes,prespecified_coherence_rule,No additional direct sleep-to-activity causal effect is imposed.
+shared daily residual,truth_only_available_for_later_mobility_cell,prespecified_structural_assumption,Allows modest same-day association without merging domains.
+complete-data generation,missingness_applied_later,prespecified_generation_order,Separates underlying activity from whether it was recorded.

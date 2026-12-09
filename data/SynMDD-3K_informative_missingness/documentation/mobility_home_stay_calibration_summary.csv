@@ -1,0 +1,4 @@
+check,reference,observed,interpretation
+weekday_home_stay_median_minutes,1254.0,1252.0,RADAR-MDD descriptive median; cohort calibration anchor.
+weekend_home_stay_median_minutes,1338.0,1336.0,RADAR-MDD descriptive median; cohort calibration anchor.
+two_week_symptom_home_stay_correlation,positive_direction_only,0.10316261921638209,Unadjusted simulated 14-day correlation; not comparable numerically with RADAR-MDD's adjusted PHQ-8 coefficient.

@@ -1,0 +1,8 @@
+comparison,outcome,reference_value,ci_lower,ci_upper,role_in_simulation
+combined_vs_psychotherapy,response_rr,1.27,1.14,1.39,calibration_target_mean_of_two_contrasts
+combined_vs_medication,response_rr,1.25,1.14,1.37,calibration_target_mean_of_two_contrasts
+psychotherapy_vs_medication,response_rr,0.99,0.92,1.08,validation_of_equal_monotherapy_effect
+combined_vs_psychotherapy,remission_rr,1.22,1.08,1.39,calibration_target_mean_of_two_contrasts
+combined_vs_medication,remission_rr,1.23,1.09,1.39,calibration_target_mean_of_two_contrasts
+combined_vs_psychotherapy,smd,0.3,0.14,0.45,held_out_validation
+combined_vs_medication,smd,0.33,0.2,0.47,held_out_validation

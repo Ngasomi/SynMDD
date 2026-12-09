@@ -1,0 +1,11 @@
+component,base_case_value,evidence_status,interpretation
+observation role,create_analyst_facing_observed_data_without_changing_truth,prespecified_design_decision,Truth remains separate from observed data.
+PHQ-9 availability while active,0.7,RADAR_Engage_informed_anchor,Not a universal MDD completion rate.
+EMA availability while active,0.7,literature_informed_operational,Daily EMA differs from weekly PHQ-8.
+wearable availability while active,0.8809523809523809,RADAR_Engage_informed_anchor,Availability definition is protocol-specific.
+phone availability while active,0.9,operational_assumption,Must be sensitivity-tested.
+study dropout,0.1,operational_12_week_scenario,Not treatment discontinuation.
+direct symptom effect,non_informative_base_case,conservative_base_case_with_informative_companion,Base case: no direct symptom effect. The informative companion release applies -0.08 (availability) and +0.08 (dropout) log-odds per latent point.
+device-level dependence,shared_wearable_and_phone_processes,measurement_system_structure,Related streams can be missing together.
+life-event reporting,0.8,operational_assumption,A true event can remain unreported.
+missing-value handling,preserve_as_missing_with_reason_no_imputation,prespecified_data_governance_decision,Missing values are never converted to zero.

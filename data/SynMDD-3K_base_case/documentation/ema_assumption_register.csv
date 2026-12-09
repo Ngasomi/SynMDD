@@ -1,0 +1,10 @@
+component,base_case_value,evidence_status,interpretation
+module role,optional_secondary_exploratory_extension,prespecified_design_decision,EMA is optional and secondary to PHQ-9.
+response classification,prespecified_longitudinal_phq9_rules_only,prespecified_scientific_safeguard,EMA cannot determine or modify response class.
+prompt schedule,one_daily_prompt_on_each_sensing_day,operational_design_decision,"Supports day-to-day, not within-day, analysis."
+item domains,"ema_depressed_mood, ema_loss_of_interest, ema_low_energy, ema_perceived_stress",conceptually_literature_informed,The exact items are not a validated scale.
+response scale,0–10,operational_measurement_choice,Integer ratings; higher values are worse.
+shared daily error SD,0.75,operational_requires_sensitivity_analysis,Not estimated from individual-level MDD EMA data.
+item-specific error SD,1.0,operational_requires_sensitivity_analysis,Not estimated from individual-level MDD EMA data.
+stress life-event loading,0.5,operational_requires_sensitivity_analysis,"A simulation coefficient, not a clinical effect size."
+person-level shared and item offsets SD,1.05,design_choice_with_plausibility_context,"Stable personal rating styles; set so the between-person correlation of mean mood and interest with the mean latent symptom is about 0.80 (Bauer et al. 2018, non-MDD-confirmed sample, context only). Scenarios 0 and 1.5."

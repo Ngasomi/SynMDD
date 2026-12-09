@@ -1,0 +1,9 @@
+calibration_outcome,participant_count,participant_proportion,definition
+full_response,928,0.30933333333333335,At least 50% PHQ-9 reduction.
+partial_response,985,0.3283333333333333,At least 25% but less than 50% reduction.
+non_response,1087,0.36233333333333334,Less than 25% PHQ-9 reduction.
+remission,378,0.126,Endpoint PHQ-9 from 0 to 4.
+meaningful_improvement,1796,0.5986666666666667,Reduction of at least 5 points.
+reliable_improvement,1554,0.518,Reduction of at least 6 points.
+any_worsening,376,0.12533333333333332,Endpoint PHQ-9 above baseline.
+reliable_worsening,133,0.044333333333333336,Worsening of at least 6 points.

@@ -1,0 +1,8 @@
+requirement,completed,interpretation
+structural_integrity_checks,True,"Rows, assessment schedules, score limits and integer PHQ-9 values passed validation."
+mean_reduction_compared_with_lewis_anchor,True,"External comparison only: under the Katzelnick rate anchor the generated mean reduction is expected to sit above the Lewis change interval; the realised difference is reported, not gated."
+endpoint_sd_uncertainty_interval_available,False,No uncertainty interval is currently available; the SD difference is reported without an arbitrary pass/fail rule.
+multi_seed_stability_evaluated,True,Required before distinguishing a stable generator property from one random realization.
+treatment_comparisons_standardised_over_allocation_strata,True,Response RRs are calibration targets at the stratum-standardised level; remission RRs and SMDs are held-out checks; crude ratios are shown as confounded by indication.
+available_real_data_compared,False,Compare overlapping variables without claiming validation of variables absent from the real data.
+calibration_parameters_frozen,True,Treatment-effect parameters and the sensitivity log SD were calibrated on separate seeds and frozen; the 20-seed audit (Cell 30) checks their stability.
